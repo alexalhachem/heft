@@ -6,6 +6,6 @@ A gym timer with your own splits, supersets and a rank for every muscle. It is a
 
 **Your data** stays in the browser on your own device. Nothing is sent anywhere. In Profile, *Save a backup* gives you a copy you can load on another device.
 
-**Changing Heft:** change `V` in `sw.js` whenever a file changes, so phones fetch the new version.
+**Changing Heft:** every push to `main` goes live by itself in a minute or two. A phone fetches the new version when Heft is opened, and uses it the time after. A new file in `js` also has to be added to the list in `sw.js`.
 
 The strength standards are approximations. Work by others is listed in `licenses.txt`.
