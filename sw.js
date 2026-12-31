@@ -1,6 +1,6 @@
 // Keeps a full copy of Heft on the device, so it opens at once and with no signal.
 // Every deploy gives V a new number. The new copy is then fetched whole, and is used the next time Heft opens.
-const V = 'heft-f825fe26'
+const V = 'heft-3cae72d2'
 const FILES = ['./', 'app.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/180.png', 'icons/192.png',
   ...['app', 'backup', 'badge', 'body', 'data', 'home', 'icons', 'player', 'rank', 'sort', 'sound', 'store', 'superset', 'ui', 'views'].map(f => `js/${f}.js`)]
 
