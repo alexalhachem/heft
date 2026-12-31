@@ -24,11 +24,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      # Phones keep a copy of Heft and only fetch a new one when this number changes.
-      - name: Number this version
-        run: |
-          sed -i "s/^const V = .*/const V = 'heft-${GITHUB_SHA::8}'/" sw.js
-          grep "^const V = 'heft-${GITHUB_SHA::8}'$" sw.js
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
